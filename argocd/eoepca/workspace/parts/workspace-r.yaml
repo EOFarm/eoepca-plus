@@ -35,7 +35,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: workspace-r
-          image: ghcr.io/versioneer-tech/workspace-r:v1.0.0-rc.8@sha256:c5980e54bb6a821ef63503c06f909b8e2fe77d5745ba93b792895e221e3ed844
+          image: ghcr.io/versioneer-tech/workspace-r:v1.0.0@sha256:19634cb5b443f9a20d3b086f644089abf6560c40410b5252915bc807f2f4fcaa
           imagePullPolicy: Always
           securityContext:
             allowPrivilegeEscalation: false

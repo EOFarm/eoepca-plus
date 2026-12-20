@@ -6,5 +6,5 @@ metadata:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
     argocd.argoproj.io/sync-wave: "100"
 spec:
-  package: ghcr.io/versioneer-tech/provider-datalab:1.0.0-rc.8@sha256:5bd4c794a18bc026bb15dfd87813b957f35d909da2cb3001ffda01166520d040
+  package: ghcr.io/versioneer-tech/provider-datalab:1.0.0@sha256:68b0e7146e37b66bf54249bad4bec653cfeabc688195362da293db4e141e051a
   skipDependencyResolution: true
