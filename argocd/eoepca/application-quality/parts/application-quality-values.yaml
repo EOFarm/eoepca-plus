@@ -26,7 +26,7 @@ application-quality:
     realmBaseUrl: "https://develop-v2.eoepca.org/iam/auth/realms/eoepca"
     clientId: application-quality-bb
     clientSecret: ""
-    postLogoutRedirectUrl: "https://application-quality.develop-v2.eoepca.org/"
+    postLogoutRedirectUrl: "https://application-quality.develop-v2.eoepca.org/oidc/post-logout/"
     loginRedirectUrl: "https://application-quality.develop-v2.eoepca.org/"
     rpRedirectUri: "https://application-quality.develop-v2.eoepca.org/"
 
